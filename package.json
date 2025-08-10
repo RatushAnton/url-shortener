@@ -1,0 +1,9 @@
+{
+	"scripts": {
+		"dev": "concurrently -n api,web -c blue,magenta \"pnpm --filter ./apps/api dev\" \"pnpm --filter ./apps/web dev\"",
+		"dev:all": "docker compose up -d && pnpm dev"
+  	},
+	"devDependencies": {
+		"concurrently": "^9.2.0"
+	}
+}
